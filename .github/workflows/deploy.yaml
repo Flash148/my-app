@@ -1,0 +1,44 @@
+name: Deploy Web App   
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Web App
+        run: echo "Building Web App"
+
+
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Web App
+        run: echo "Testing Web App"
+
+
+
+
+
+# on:
+#   push:
+#     branches:
+#       - master
+#       - main
+#       - staging
+
+# on:
+#   push:
+#     branches:
+#       - master
+#       - main
+
+# on: 
+#   pull_request:
+#     branches:
+#       - master
+
